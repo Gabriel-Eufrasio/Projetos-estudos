@@ -1,0 +1,24 @@
+body {
+    background-color: rgb(139, 139, 139);
+
+
+}
+
+.card {
+    background-color: rgb(146, 155, 155);
+    width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+img {
+    border-radius: 40%;
+}
+a {
+    background-color: darkgray;
+    padding : 5px; 
+    border-radius: 50%;
+
+}
+
+

@@ -1,0 +1,71 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    color: #fff9f9;
+    position: sticky;
+}
+
+body {
+    background-image: url(https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aWJ2cmczMmRmd3Q1ZHByaXJvb2xzbGxxNjZvbmZwaWgzaDFmbWNoeiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/D7ZXU6eiZ4V7AEsOjV/giphy.gif);
+    min-height: 150vh;
+    background-size: cover;
+
+    background-position: center;
+
+
+    background-repeat: no-repeat;
+
+
+    width: 100vh;
+    height: 100vh;
+}
+
+
+h1 {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff9f9;
+}
+
+ul {
+    display: flex;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
+
+a {
+
+    color: rgb(7, 4, 7);
+
+}
+
+a:hover {
+
+    color: #ffeded;
+}
+
+.ativo {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    background: linear-gradient(45deg, #050202, #ff0000, #000000);
+    align-items: center;
+    justify-content: center;
+    background-image: url(https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ajZveW83dmRoNmIxOHVvNDFlMGhhdXNmemNxZ2E0bG9icHZmeDNmZiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/j6qnywnl0m6iFAM3Re/giphy.gif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-position: center 25%;
+
+
+}
